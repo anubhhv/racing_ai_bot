@@ -1,0 +1,8 @@
+numpy
+gymnasium
+stable-baselines3
+pygame-ce
+matplotlib
+# torch: install the CPU build first (no NVIDIA needed):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# optional: tensorboard (training curves via `tensorboard --logdir runs`), pytest
