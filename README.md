@@ -14,11 +14,10 @@ The trained driver on three different procedurally generated tracks. Yellow line
 sensors. The dotted trail is the racing line coloured by speed: slow in the corners, fast on the
 straights.
 
-<p align="center">
-  <img src="docs/track-1.png" width="32%" alt="Driver on track 1">
-  <img src="docs/track-2.png" width="32%" alt="Driver on track 2">
-  <img src="docs/track-3.png" width="32%" alt="Driver on track 3">
-</p>
+<img width="979" height="629" alt="image" src="https://github.com/user-attachments/assets/8d388ad5-d6df-4b86-a240-14024412ea5e" />
+<img width="979" height="629" alt="image" src="https://github.com/user-attachments/assets/daded3c4-e8fb-4012-a5e8-c8c6802c13d9" />
+<img width="979" height="629" alt="image" src="https://github.com/user-attachments/assets/29547db7-76e9-4f13-961d-97f819daf778" />
+
 
 ## Features
 
